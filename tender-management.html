@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tender Management | Ubuntu Tech Consultants Solutions</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="app-layout">
+<aside class="app-sidebar">
+  <div class="app-sidebar-head">
+    <img src="ubuntu solution logo.png" alt="Ubuntu Tech Logo" style="height:44px; width:auto; object-fit:contain; background:#fff; padding:4px 6px; border-radius:8px; border:1px solid var(--border-light); margin-right:8px;">
+    <div class="sidebar-logo-text">
+      <span class="sidebar-logo-name">Ubuntu Tech</span>
+      <span class="sidebar-logo-sub">Tender & PM Platform</span>
+    </div>
+    <img src="ethekwini muncipality logo.jpg" alt="eThekwini Logo" style="height:34px; width:auto; object-fit:contain; background:#fff; padding:3px 5px; border-radius:6px; border:1px solid var(--border-light); margin-left:8px;">
+  </div>
+  <nav class="app-sidebar-nav">
+    <div class="sidebar-section">Overview</div>
+    <a href="executive-dashboard.html" class="nav-link"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>Executive Dashboard</a>
+    <div class="sidebar-section">Procurement</div>
+    <a href="tender-management.html" class="nav-link active"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>Tender Opportunities<span class="nav-badge blue">126</span></a>
+    <a href="tender-management.html" class="nav-link active"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>Tender Management</a>
+    <a href="#" class="nav-link"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>Suppliers</a>
+    <a href="#" class="nav-link"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>Evaluations</a>
+    <div class="sidebar-section">Projects</div>
+    <a href="construction-projects.html" class="nav-link"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>Projects<span class="nav-badge amber">42</span></a>
+    <a href="schedule.html" class="nav-link"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>Schedule</a>
+    <div class="sidebar-section">Controls</div>
+    <a href="budget.html" class="nav-link"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Budget & Cost</a>
+    <a href="risk.html" class="nav-link"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>Risks<span class="nav-badge">11</span></a>
+    <a href="contracts.html" class="nav-link"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>Contracts</a>
+    <div class="sidebar-section">Reporting</div>
+    <a href="reports.html" class="nav-link"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>Reports</a>
+  </nav>
+  <div class="sidebar-foot"><div class="user-block"><div class="user-avatar">AM</div><div class="user-info"><div class="user-name">A. Mthembu</div><div class="user-role">Project Executive</div></div><a href="login.html" class="logout-btn"><svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/></svg></a></div></div>
+</aside>
+<main class="app-main">
+<div class="app-topbar">
+  <div class="breadcrumbs"><a href="index.html">Home</a><span class="sep">/</span><a href="executive-dashboard.html">Dashboard</a><span class="sep">/</span><span class="cur">Tender Management</span></div>
+  <div class="topbar-right"><div style="display:inline-flex; align-items:center; gap:8px; padding:6px 12px; background:var(--color-accent-bg); border:1px solid var(--color-accent-border); border-radius:var(--radius-md); margin-right:8px;"><div style="width:6px; height:6px; background:var(--color-accent); border-radius:50%;"></div><span style="font-size:11.5px; font-weight:700; color:var(--color-accent);">eThekwini Municipality Context</span></div><button class="icon-btn"><svg width="19" height="19" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/></svg><span class="notif-dot"></span></button><div class="topbar-user"><div class="user-avatar" style="width:34px; height:34px; font-size:12.5px;">AM</div><div class="topbar-user-name"><span class="n">A. Mthembu</span><span class="r">Executive Access</span></div></div></div>
+</div>
+<div class="app-body">
+
+  <!-- Tender Banner with Images -->
+  <div style="background:#fff; border:1px solid var(--border-light); border-radius:var(--radius-xl); overflow:hidden; box-shadow:var(--shadow-sm); margin-bottom:24px;">
+    <div style="display:grid; grid-template-columns:1.5fr 1fr; gap:0;">
+      <div style="position:relative; min-height:180px;">
+        <img src="images/IMG-20260511-WA0246.jpg" alt="Tender Management Overview" style="width:100%; height:100%; object-fit:cover; min-height:180px;">
+        <div style="position:absolute; inset:0; background:linear-gradient(90deg, rgba(15,61,126,0.90) 0%, rgba(15,61,126,0.58) 55%, transparent 100%);"></div>
+        <div style="position:absolute; top:0; left:0; bottom:0; padding:24px 28px; display:flex; flex-direction:column; justify-content:center; max-width:78%;">
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:8px;">
+            <img src="ubuntu solution logo.png" alt="Ubuntu Logo" style="height:30px; width:auto; background:#fff; padding:3px 5px; border-radius:6px; border:1px solid rgba(255,255,255,0.2);">
+            <div style="width:1px; height:26px; background:rgba(255,255,255,0.25);"></div>
+            <img src="ethekwini muncipality logo.jpg" alt="eThekwini Logo" style="height:28px; width:auto; background:#fff; padding:3px 5px; border-radius:6px; border:1px solid rgba(255,255,255,0.2);">
+          </div>
+          <h2 style="font-size:22px; font-weight:800; color:#fff; margin-bottom:5px; letter-spacing:-0.2px;">Tender Opportunities & Procurement</h2>
+          <p style="font-size:13px; color:rgba(255,255,255,0.85); line-height:1.5;">Browse, filter and manage all active tenders across construction, infrastructure, services and supply categories.</p>
+        </div>
+      </div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:5px; padding:5px;">
+        <div style="border-radius:var(--radius-sm); overflow:hidden;"><img src="images/IMG-20260511-WA0244.jpg" alt="Tender Category 1" style="width:100%; height:100%; object-fit:cover; min-height:85px;"></div>
+        <div style="border-radius:var(--radius-sm); overflow:hidden;"><img src="images/IMG-20260511-WA0245.jpg" alt="Tender Category 2" style="width:100%; height:100%; object-fit:cover; min-height:85px;"></div>
+        <div style="border-radius:var(--radius-sm); overflow:hidden;"><img src="images/IMG-20260511-WA0242.jpg" alt="Tender Category 3" style="width:100%; height:100%; object-fit:cover; min-height:85px;"></div>
+        <div style="border-radius:var(--radius-sm); overflow:hidden;"><img src="images/IMG-20260511-WA0241.jpg" alt="Tender Category 4" style="width:100%; height:100%; object-fit:cover; min-height:85px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-head">
+    <div class="page-title">
+      <h1>Find Tender Opportunities</h1>
+      <p>Search and filter active tenders across construction, infrastructure, services and supply categories.</p>
+    </div>
+    <div class="page-actions">
+      <button class="btn btn-ghost btn-sm">Export List</button>
+      <button class="btn btn-primary btn-sm" style="background:var(--color-primary); color:#fff;">New Tender</button>
+    </div>
+  </div>
+  <div class="kpi-grid" style="grid-template-columns:repeat(5,1fr); margin-bottom:24px;">
+    <div class="kpi-card"><div class="kpi-top"><div class="kpi-label">Open Tenders</div><div class="kpi-icon-wrap blue"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></div></div><div class="kpi-value">73</div><div class="kpi-foot"><span style="color:var(--color-primary); font-weight:700;">Accepting Bids</span></div></div>
+    <div class="kpi-card"><div class="kpi-top"><div class="kpi-label">Closing Soon</div><div class="kpi-icon-wrap amber"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div></div><div class="kpi-value" style="color:var(--status-amber);">18</div><div class="kpi-foot"><span style="color:var(--status-amber); font-weight:700;">Next 14 Days</span></div></div>
+    <div class="kpi-card"><div class="kpi-top"><div class="kpi-label">Under Evaluation</div><div class="kpi-icon-wrap navy"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg></div></div><div class="kpi-value">35</div><div class="kpi-foot"><span style="color:var(--text-tertiary);">Bid Committees</span></div></div>
+    <div class="kpi-card"><div class="kpi-top"><div class="kpi-label">Awarded (YTD)</div><div class="kpi-icon-wrap green"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div></div><div class="kpi-value" style="color:var(--status-green);">89</div><div class="kpi-foot"><span style="color:var(--status-green); font-weight:700;">R 4.12B Value</span></div></div>
+    <div class="kpi-card"><div class="kpi-top"><div class="kpi-label">Total Pipeline</div><div class="kpi-icon-wrap gold"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div></div><div class="kpi-value">126</div><div class="kpi-foot"><span style="color:var(--text-tertiary);">All Statuses</span></div></div>
+  </div>
+  <div style="background:#fff; border:1px solid var(--border-light); border-radius:var(--radius-lg); padding:24px; box-shadow:var(--shadow-xs); margin-bottom:24px;">
+    <div style="display:flex; gap:12px; margin-bottom:20px;">
+      <div style="flex:1; position:relative;">
+        <svg style="position:absolute; left:14px; top:50%; transform:translateY(-50%); width:18px; height:18px; color:var(--text-muted);" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        <input type="text" placeholder="Search by tender reference, title, category or department..." style="width:100%; padding:12px 16px 12px 44px; border:1.5px solid var(--border-light); border-radius:var(--radius-md); font-size:14px; font-family:inherit;">
+      </div>
+      <button class="btn btn-primary btn-sm" style="background:var(--color-primary); color:#fff; padding:12px 24px;">Search</button>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(6, 1fr); gap:12px;">
+      <div>
+        <label style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; color:var(--text-muted); display:block; margin-bottom:6px;">Category</label>
+        <select style="width:100%; padding:9px 12px; border:1.5px solid var(--border-light); border-radius:var(--radius-sm); font-size:13px; font-family:inherit; background:#fff;"><option>All Categories</option><option>Construction</option><option>Civil Engineering</option><option>Electrical</option><option>ICT</option><option>Supply & Delivery</option><option>Services</option><option>Professional Services</option></select>
+      </div>
+      <div>
+        <label style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; color:var(--text-muted); display:block; margin-bottom:6px;">Status</label>
+        <select style="width:100%; padding:9px 12px; border:1.5px solid var(--border-light); border-radius:var(--radius-sm); font-size:13px; font-family:inherit; background:#fff;"><option>All Statuses</option><option>Open</option><option>Closing Soon</option><option>Upcoming</option><option>Under Evaluation</option><option>Awarded</option><option>Closed</option></select>
+      </div>
+      <div>
+        <label style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; color:var(--text-muted); display:block; margin-bottom:6px;">Department</label>
+        <select style="width:100%; padding:9px 12px; border:1.5px solid var(--border-light); border-radius:var(--radius-sm); font-size:13px; font-family:inherit; background:#fff;"><option>All Departments</option><option>Road Infrastructure</option><option>Water & Sanitation</option><option>Housing</option><option>Electrical Services</option><option>Facilities Management</option></select>
+      </div>
+      <div>
+        <label style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; color:var(--text-muted); display:block; margin-bottom:6px;">Closing Date</label>
+        <select style="width:100%; padding:9px 12px; border:1.5px solid var(--border-light); border-radius:var(--radius-sm); font-size:13px; font-family:inherit; background:#fff;"><option>Any Date</option><option>This Week</option><option>Next 14 Days</option><option>This Month</option><option>Next 3 Months</option></select>
+      </div>
+      <div>
+        <label style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; color:var(--text-muted); display:block; margin-bottom:6px;">Estimated Value</label>
+        <select style="width:100%; padding:9px 12px; border:1.5px solid var(--border-light); border-radius:var(--radius-sm); font-size:13px; font-family:inherit; background:#fff;"><option>All Values</option><option>Under R 10M</option><option>R 10M - R 50M</option><option>R 50M - R 200M</option><option>Over R 200M</option></select>
+      </div>
+      <div>
+        <label style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; color:var(--text-muted); display:block; margin-bottom:6px;">Site Visit</label>
+        <select style="width:100%; padding:9px 12px; border:1.5px solid var(--border-light); border-radius:var(--radius-sm); font-size:13px; font-family:inherit; background:#fff;"><option>Required / Not</option><option>Required</option><option>Not Required</option></select>
+      </div>
+    </div>
+  </div>
+  <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:20px;">
+    <div style="background:#fff; border:1px solid var(--border-light); border-radius:var(--radius-lg); box-shadow:var(--shadow-xs); overflow:hidden; transition:all 0.25s ease;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='var(--shadow-md)';this.style.borderColor='var(--color-primary-border)';" onmouseout="this.style.transform='';this.style.boxShadow='';this.style.borderColor='';">
+      <div style="height:92px; position:relative; overflow:hidden;">
+        <img src="images/IMG-20260511-WA0423.jpg" alt="Roads & Stormwater" style="width:100%; height:100%; object-fit:cover;">
+        <div style="position:absolute; inset:0; background:linear-gradient(90deg, rgba(15,61,126,0.92) 0%, rgba(15,61,126,0.75) 40%, rgba(184,134,11,0.70) 100%);"></div>
+        <div style="position:absolute; inset:0; padding:6px 16px; display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:11px; font-weight:800; color:#fff; letter-spacing:0.8px;">TENDER 35896-1M</span>
+          <span style="font-size:10.5px; font-weight:700; color:rgba(255,255,255,0.95);">Construction / Infrastructure</span>
+        </div>
+      </div>
+      <div style="padding:20px 22px;">
+        <h3 style="font-size:15px; font-weight:700; color:var(--text-primary); margin-bottom:14px; line-height:1.4;">Maintenance & Repairs to Roads and Stormwater Infrastructure — Ward 34 & 36</h3>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px;">
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Status</div>
+            <span style="display:inline-flex; align-items:center; gap:5px; padding:3px 10px; background:var(--status-green-bg); border:1px solid var(--status-green-border); color:var(--status-green); border-radius:100px; font-size:11px; font-weight:700;">● OPEN</span>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Closing Date</div>
+            <div style="font-size:13px; font-weight:700; color:var(--status-red);">08 July 2026</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Contract Period</div>
+            <div style="font-size:13px; font-weight:600; color:var(--text-secondary);">36 Months</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Procuring Entity</div>
+            <div style="font-size:13px; font-weight:600; color:var(--text-secondary);">Road Infrastructure Mgmt</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Est. Value</div>
+            <div style="font-size:15px; font-weight:800; color:var(--color-accent);">R 148.2M</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Site Visit</div>
+            <div style="font-size:13px; font-weight:600; color:var(--color-primary);">15 June 2026 • Compulsory</div>
+          </div>
+        </div>
+        <div style="display:flex; gap:8px; padding-top:14px; border-top:1px solid var(--border-light);">
+          <button class="btn btn-primary btn-sm" style="background:var(--color-primary); color:#fff; flex:1;">View Tender</button>
+          <button class="btn btn-outline btn-sm">Documents</button>
+          <button class="btn btn-ghost btn-sm">⭐ Watchlist</button>
+        </div>
+      </div>
+    </div>
+    <div style="background:#fff; border:1px solid var(--border-light); border-radius:var(--radius-lg); box-shadow:var(--shadow-xs); overflow:hidden; transition:all 0.25s ease;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='var(--shadow-md)';this.style.borderColor='var(--color-primary-border)';" onmouseout="this.style.transform='';this.style.boxShadow='';this.style.borderColor='';">
+      <div style="height:92px; position:relative; overflow:hidden;">
+        <img src="images/IMG-20260511-WA0258.jpg" alt="Water Pipeline Upgrade" style="width:100%; height:100%; object-fit:cover;">
+        <div style="position:absolute; inset:0; background:linear-gradient(90deg, rgba(184,134,11,0.95) 0%, rgba(184,134,11,0.75) 40%, rgba(15,61,126,0.75) 100%);"></div>
+        <div style="position:absolute; inset:0; padding:6px 16px; display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:11px; font-weight:800; color:#fff; letter-spacing:0.8px;">TENDER 36102-4M</span>
+          <span style="font-size:10.5px; font-weight:700; color:rgba(255,255,255,0.95);">Water & Sanitation</span>
+        </div>
+      </div>
+      <div style="padding:20px 22px;">
+        <h3 style="font-size:15px; font-weight:700; color:var(--text-primary); margin-bottom:14px; line-height:1.4;">Upgrade of Northern Network Water Pipeline — Phase 2 Expansion</h3>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px;">
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Status</div>
+            <span style="display:inline-flex; align-items:center; gap:5px; padding:3px 10px; background:var(--status-amber-bg); border:1px solid var(--status-amber-border); color:var(--status-amber); border-radius:100px; font-size:11px; font-weight:700;">● CLOSING SOON</span>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Closing Date</div>
+            <div style="font-size:13px; font-weight:700; color:var(--status-amber);">24 June 2026</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Contract Period</div>
+            <div style="font-size:13px; font-weight:600; color:var(--text-secondary);">18 Months</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Procuring Entity</div>
+            <div style="font-size:13px; font-weight:600; color:var(--text-secondary);">Water & Sanitation Dept</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Est. Value</div>
+            <div style="font-size:15px; font-weight:800; color:var(--color-accent);">R 67.8M</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Site Visit</div>
+            <div style="font-size:13px; font-weight:600; color:var(--text-tertiary);">Optional</div>
+          </div>
+        </div>
+        <div style="display:flex; gap:8px; padding-top:14px; border-top:1px solid var(--border-light);">
+          <button class="btn btn-primary btn-sm" style="background:var(--color-primary); color:#fff; flex:1;">View Tender</button>
+          <button class="btn btn-outline btn-sm">Documents</button>
+          <button class="btn btn-ghost btn-sm">⭐ Watchlist</button>
+        </div>
+      </div>
+    </div>
+    <div style="background:#fff; border:1px solid var(--border-light); border-radius:var(--radius-lg); box-shadow:var(--shadow-xs); overflow:hidden; transition:all 0.25s ease;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='var(--shadow-md)';this.style.borderColor='var(--color-primary-border)';" onmouseout="this.style.transform='';this.style.boxShadow='';this.style.borderColor='';">
+      <div style="height:92px; position:relative; overflow:hidden;">
+        <img src="images/IMG-20260511-WA0371.jpg" alt="Housing Development" style="width:100%; height:100%; object-fit:cover;">
+        <div style="position:absolute; inset:0; background:linear-gradient(90deg, rgba(21,128,61,0.92) 0%, rgba(21,128,61,0.70) 40%, rgba(15,61,126,0.75) 100%);"></div>
+        <div style="position:absolute; inset:0; padding:6px 16px; display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:11px; font-weight:800; color:#fff; letter-spacing:0.8px;">TENDER 35778-2B</span>
+          <span style="font-size:10.5px; font-weight:700; color:rgba(255,255,255,0.95);">Building Construction</span>
+        </div>
+      </div>
+      <div style="padding:20px 22px;">
+        <h3 style="font-size:15px; font-weight:700; color:var(--text-primary); margin-bottom:14px; line-height:1.4;">Clayville Housing Development — Phase 3 (480 Units) Community Infrastructure</h3>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px;">
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Status</div>
+            <span style="display:inline-flex; align-items:center; gap:5px; padding:3px 10px; background:var(--status-green-bg); border:1px solid var(--status-green-border); color:var(--status-green); border-radius:100px; font-size:11px; font-weight:700;">● OPEN</span>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Closing Date</div>
+            <div style="font-size:13px; font-weight:700; color:var(--text-primary);">15 August 2026</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Contract Period</div>
+            <div style="font-size:13px; font-weight:600; color:var(--text-secondary);">48 Months</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Procuring Entity</div>
+            <div style="font-size:13px; font-weight:600; color:var(--text-secondary);">Housing Department</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Est. Value</div>
+            <div style="font-size:15px; font-weight:800; color:var(--color-accent);">R 224.0M</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Site Visit</div>
+            <div style="font-size:13px; font-weight:600; color:var(--color-primary);">02 July 2026 • Compulsory</div>
+          </div>
+        </div>
+        <div style="display:flex; gap:8px; padding-top:14px; border-top:1px solid var(--border-light);">
+          <button class="btn btn-primary btn-sm" style="background:var(--color-primary); color:#fff; flex:1;">View Tender</button>
+          <button class="btn btn-outline btn-sm">Documents</button>
+          <button class="btn btn-ghost btn-sm">⭐ Watchlist</button>
+        </div>
+      </div>
+    </div>
+    <div style="background:#fff; border:1px solid var(--border-light); border-radius:var(--radius-lg); box-shadow:var(--shadow-xs); overflow:hidden; transition:all 0.25s ease;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='var(--shadow-md)';this.style.borderColor='var(--color-primary-border)';" onmouseout="this.style.transform='';this.style.boxShadow='';this.style.borderColor='';">
+      <div style="height:92px; position:relative; overflow:hidden;">
+        <img src="images/IMG-20260511-WA0250.jpg" alt="Electrical Infrastructure" style="width:100%; height:100%; object-fit:cover;">
+        <div style="position:absolute; inset:0; background:linear-gradient(90deg, rgba(29,78,216,0.92) 0%, rgba(15,61,126,0.78) 45%, rgba(184,134,11,0.65) 100%);"></div>
+        <div style="position:absolute; inset:0; padding:6px 16px; display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:11px; font-weight:800; color:#fff; letter-spacing:0.8px;">TENDER 36215-7S</span>
+          <span style="font-size:10.5px; font-weight:700; color:rgba(255,255,255,0.95);">Electrical Infrastructure</span>
+        </div>
+      </div>
+      <div style="padding:20px 22px;">
+        <h3 style="font-size:15px; font-weight:700; color:var(--text-primary); margin-bottom:14px; line-height:1.4;">Street Lighting Upgrade & Metering Installation — South Durban Precinct</h3>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px;">
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Status</div>
+            <span style="display:inline-flex; align-items:center; gap:5px; padding:3px 10px; background:var(--status-navy-bg); border:1px solid var(--status-navy-border); color:var(--color-primary); border-radius:100px; font-size:11px; font-weight:700;">● UPCOMING</span>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Closing Date</div>
+            <div style="font-size:13px; font-weight:700; color:var(--text-primary);">28 September 2026</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Contract Period</div>
+            <div style="font-size:13px; font-weight:600; color:var(--text-secondary);">24 Months</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Procuring Entity</div>
+            <div style="font-size:13px; font-weight:600; color:var(--text-secondary);">Electrical Services</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Est. Value</div>
+            <div style="font-size:15px; font-weight:800; color:var(--color-accent);">R 89.5M</div>
+          </div>
+          <div>
+            <div style="font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.4px; color:var(--text-muted); margin-bottom:3px;">Site Visit</div>
+            <div style="font-size:13px; font-weight:600; color:var(--text-tertiary);">TBC</div>
+          </div>
+        </div>
+        <div style="display:flex; gap:8px; padding-top:14px; border-top:1px solid var(--border-light);">
+          <button class="btn btn-primary btn-sm" style="background:var(--color-primary); color:#fff; flex:1;">View Tender</button>
+          <button class="btn btn-outline btn-sm">Documents</button>
+          <button class="btn btn-ghost btn-sm">⭐ Watchlist</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="display:flex; justify-content:center; align-items:center; gap:6px; margin-top:28px;">
+    <button class="btn btn-ghost btn-sm">← Previous</button>
+    <button class="btn btn-primary btn-sm" style="background:var(--color-primary); color:#fff;">1</button>
+    <button class="btn btn-ghost btn-sm">2</button>
+    <button class="btn btn-ghost btn-sm">3</button>
+    <button class="btn btn-ghost btn-sm">4</button>
+    <span style="color:var(--text-muted);">...</span>
+    <button class="btn btn-ghost btn-sm">16</button>
+    <button class="btn btn-ghost btn-sm">Next →</button>
+  </div>
+</div>
+</main>
+</div>
+</body>
+</html>
